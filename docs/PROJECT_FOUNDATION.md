@@ -1,0 +1,235 @@
+# PitchLab — Project Foundation v1.0
+
+## 1. Project Overview
+
+**Project name:** PitchLab
+
+**Project type:** Football Portal / Football Statistics & Analytics Platform.
+
+**Concept:**
+
+PitchLab is a web platform focused on football information, player statistics and match data. Its purpose is to make football data accessible and understandable through a convenient website interface, structured statistics and visualizations.
+
+The platform should combine the experience of a football portal with analytical capabilities.
+
+The project is initially being developed as a portfolio project to demonstrate practical fullstack development skills. However, the possibility of developing it into a public product and monetizing it in the future should remain open.
+
+## 2. Target Audience
+
+**Primary audience:**
+- Football fans.
+- Football analysts.
+
+**Additional audience:**
+- Scouts.
+- Coaches.
+- Football journalists.
+- Other people interested in football statistics and data.
+
+The platform should be accessible to ordinary users while providing useful statistical information for more advanced users.
+
+## 3. Product Vision
+
+PitchLab should provide users with convenient access to football information and statistics.
+
+The main product direction includes:
+
+- Football matches catalog.
+- Football players catalog.
+- Individual player statistics.
+- Football statistics visualization.
+- REST API for accessing platform data.
+
+The platform should have a football portal-oriented interface rather than looking exclusively like a technical analytics dashboard.
+
+## 4. Initial Functional Scope
+
+The following features are considered the primary direction of the first version:
+
+1. Matches catalog.
+2. Players catalog.
+3. Player statistics.
+4. Football data visualization.
+5. REST API.
+
+Additional features may be considered later.
+
+Potential future functionality includes:
+- Advanced statistical indicators.
+- Player comparison.
+- xG and xA.
+- Per 90 statistics.
+- Player percentiles.
+- Personal accounts.
+- Saved players and matches.
+- Custom collections and notes.
+- Additional analytical tools.
+
+These features are not mandatory requirements for the initial MVP.
+
+## 5. Data Sources
+
+The final data source has not yet been selected.
+
+**StatsBomb Open Data** is currently being considered as a possible starting point.
+
+Before making a final decision, it is necessary to:
+- Study available datasets.
+- Understand their structure.
+- Evaluate data completeness.
+- Check available competitions and seasons.
+- Understand licensing and usage restrictions.
+- Determine whether the available information supports the intended functionality.
+
+Initially, the platform may focus on a limited number of competitions.
+
+The long-term preference is to support as many relevant competitions as the selected data sources allow.
+
+The possibility of integrating additional data providers remains open.
+
+## 6. Technology Stack
+
+The preliminary technology direction:
+
+**Backend:**
+- Python.
+- Django.
+- Django REST Framework.
+
+**Database:**
+- PostgreSQL.
+
+**Frontend:**
+- HTML.
+- CSS.
+- JavaScript.
+- HTMX.
+- Chart.js.
+
+**Development tools:**
+- Git.
+- GitHub.
+- Docker.
+- pytest.
+
+The proposed stack is not completely fixed.
+
+Technology choices should be evaluated according to:
+- Project requirements.
+- Learning objectives.
+- Practical usefulness.
+- Maintainability.
+- Employment relevance.
+
+Changes are allowed when there is a reasonable technical justification.
+
+## 7. Interface and Languages
+
+**Product direction:** Football portal.
+
+The interface should prioritize convenient navigation, attractive presentation of football information, player pages, match information and statistics.
+
+The final visual identity, color palette and detailed UI design have not yet been determined.
+
+**Languages:**
+- English.
+- Russian.
+
+Both languages should be considered during interface planning.
+
+## 8. Development and Learning Approach
+
+Development should follow a combined Learning by Doing approach.
+
+Preferred workflow:
+
+1. Understand the concept.
+2. Study the necessary theory.
+3. Complete a small practical exercise.
+4. Apply the knowledge to PitchLab.
+5. Test the implementation.
+6. Review and improve the code.
+7. Record progress using Git.
+
+Development should proceed incrementally.
+
+The preferred implementation approach is to complete functionality in connected Backend and Frontend stages rather than building the entire backend first and the entire frontend afterward.
+
+## 9. Developer Background
+
+Current knowledge:
+
+| Technology | Current level |
+|---|---|
+| Python | Basic–Intermediate |
+| SQL | Intermediate |
+| PostgreSQL | Intermediate |
+| Django | Not studied |
+| Django REST Framework | Not studied |
+| Git | Basic |
+| Git branches / PR | Beginner |
+| Docker | Beginner |
+| pytest | Almost unfamiliar |
+
+The development plan should account for this starting level.
+
+The goal is to develop independent problem-solving and programming skills, not simply assemble code generated by AI.
+
+## 10. Time Availability
+
+Current expected availability:
+
+- Approximately 2 hours per day.
+- Up to 5 days per week.
+
+The development plan should be realistic and sustainable.
+
+No fixed release deadline has been established yet.
+
+## 11. Project Goals
+
+**Primary goal:**
+
+Build a functional and technically sound project for a developer portfolio.
+
+**Secondary goals:**
+- Gain practical fullstack development experience.
+- Learn technologies through real implementation.
+- Build a structured GitHub repository.
+- Understand application architecture.
+- Gain experience with data processing and REST API development.
+
+**Long-term possibility:**
+
+Develop PitchLab into a public platform and potentially introduce monetization.
+
+This is a future possibility, not an immediate requirement.
+
+## 12. Unresolved Decisions
+
+The following questions remain open and should be investigated during project planning:
+
+- Final football data provider.
+- Exact competitions and seasons.
+- Detailed MVP functionality.
+- Final technology stack.
+- Application architecture.
+- Database structure.
+- Detailed analytical indicators.
+- UI/UX design and visual identity.
+- Deployment and hosting strategy.
+- Future monetization model.
+
+No assumptions about these decisions should be treated as confirmed requirements.
+
+## 13. Main Development Principle
+
+PitchLab should be developed as a real software product while serving as a practical learning environment.
+
+The project must balance three priorities:
+
+1. Product functionality.
+2. Technical quality.
+3. Developer learning.
+
+The goal is not to build the largest possible platform immediately, but to create a useful, working and extensible product with a solid technical foundation.
